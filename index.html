@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onyx Media: one plan for your ads and social outreach</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#070708; --surface:#111113; --ink:#F1F2F4; --muted:#9A9FA9; --line:#2A2B30;
+  --blue:#C9CED6; --on-blue:#0A0A0B; --mint:#151517; --mint-ink:#E8EAEE;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"Jost","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.nav{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+.logo{font:700 1.6rem var(--display);text-decoration:none;letter-spacing:.04em}
+.logo span{color:var(--blue)}
+nav a{margin-left:1.4rem;text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:linear-gradient(135deg,#F4F5F7,#B9BFC9 55%,#E6E8EC);color:var(--on-blue);font:600 1rem var(--body);padding:.85rem 1.4rem;border-radius:.6rem;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:2.5rem;align-items:center;padding:3.5rem 0 4.5rem}
+.hero h1{font-size:clamp(2.8rem,6.2vw,4.9rem);font-weight:600;letter-spacing:-.01em}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:34rem;margin:1.3rem 0 1.8rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.flow{width:100%;height:auto}
+.flow .ln{fill:none;stroke:var(--line);stroke-width:2}
+.flow .main{fill:none;stroke:var(--blue);stroke-width:4;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.6s .2s ease-out forwards}
+.flow text{font:600 14px var(--body);fill:var(--ink)}
+.flow .chip{fill:var(--surface);stroke:var(--line)}
+.flow .hub{fill:var(--blue)}
+.flow .hubt{fill:var(--on-blue);font:700 15px var(--display)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.flow .main{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:700;max-width:40rem}
+.sub{color:var(--muted);max-width:38rem;margin:.9rem 0 2.2rem}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.6rem}
+.svc h3{font-size:1.35rem;margin-bottom:.6rem}
+.svc p{margin:0;color:var(--muted)}
+.svc ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--blue);padding-top:1rem}
+.steps li::before{content:"Step " counter(s);display:block;font:600 .9rem var(--body);color:var(--blue);margin-bottom:.4rem}
+.steps h3{font-size:1.2rem;margin-bottom:.4rem}
+.steps p{margin:0;color:var(--muted);font-size:1rem}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;max-width:46rem}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.6rem}
+.plan.feat{background:var(--mint);border-color:var(--blue);color:var(--mint-ink)}
+.plan.feat p,.plan.feat li{color:var(--mint-ink)}
+.price{font:800 2.2rem var(--display);margin:.4rem 0}
+.price small{font:500 1rem var(--body);opacity:.75}
+.plan ul{padding-left:1.1rem;margin:.8rem 0 0;color:var(--muted)}
+.note{color:var(--muted);font-size:.95rem;margin-top:1.2rem;max-width:46rem}
+details{border-bottom:1px solid var(--line);padding:1rem 0;max-width:46rem}
+summary{cursor:pointer;font:600 1.1rem var(--display)}
+details p{color:var(--muted);margin:.6rem 0 0}
+.contact{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:1.2rem;padding:3rem 1.6rem;text-align:center;margin:2rem 0 3rem}
+.contact h2{margin:0 auto;max-width:34rem}
+.contact p{color:inherit;opacity:.8;margin:1rem auto 1.6rem;max-width:30rem}
+footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.95rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+@media (max-width:52rem){
+  .hero,.services,.plans{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  nav a:not(.btn){display:none}
+}
+@media (max-width:30rem){.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="logo" href="#top">Onyx <span>Media</span></a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#process">Process</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a><a class="btn" href="#contact" style="margin-left:1.4rem;color:var(--on-blue)">Book a call</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Your ads and social outreach, on one plan.</h1>
+        <p class="lead">Most teams run Google, Meta, LinkedIn and email as separate projects. We bring them into one plan, one calendar and one report, so every dollar and every post points the same way.</p>
+        <div class="cta"><a class="btn" href="#contact">Book a free channel audit</a><a class="btn ghost" href="#services">See what we do</a></div>
+      </div>
+      <svg class="flow" viewBox="0 0 460 340" role="img" aria-label="Five separate channels, Google Ads, Meta, LinkedIn, Email and Organic social, merging into one Onyx Media plan">
+        <g>
+          <path class="ln" d="M110 40 C230 40 230 170 330 170"/>
+          <path class="ln" d="M110 105 C220 105 230 170 330 170"/>
+          <path class="ln" d="M110 170 H330"/>
+          <path class="ln" d="M110 235 C220 235 230 170 330 170"/>
+          <path class="ln" d="M110 300 C230 300 230 170 330 170"/>
+          <path class="main" d="M110 170 H330"/>
+        </g>
+        <g>
+          <rect class="chip" x="10" y="22" width="110" height="36" rx="18"/><text x="65" y="45" text-anchor="middle">Google Ads</text>
+          <rect class="chip" x="10" y="87" width="110" height="36" rx="18"/><text x="65" y="110" text-anchor="middle">Meta</text>
+          <rect class="chip" x="10" y="152" width="110" height="36" rx="18"/><text x="65" y="175" text-anchor="middle">LinkedIn</text>
+          <rect class="chip" x="10" y="217" width="110" height="36" rx="18"/><text x="65" y="240" text-anchor="middle">Email</text>
+          <rect class="chip" x="10" y="282" width="110" height="36" rx="18"/><text x="65" y="305" text-anchor="middle">Organic social</text>
+        </g>
+        <circle class="hub" cx="365" cy="170" r="52"/>
+        <text class="hubt" x="365" y="166" text-anchor="middle">One</text>
+        <text class="hubt" x="365" y="186" text-anchor="middle">plan</text>
+      </svg>
+    </div>
+
+    <section id="services">
+      <h2>Three jobs, done for you</h2>
+      <p class="sub">We run the work end to end. You approve, we publish, and you see what it returned.</p>
+      <div class="services">
+        <article class="svc"><h3>Paid ads</h3><p>Campaign setup and weekly tuning on Google and Meta, in your own ad accounts.</p><ul><li>Audience and keyword research</li><li>Fresh ad variations every month</li><li>Landing page and lead form fixes</li></ul></article>
+        <article class="svc"><h3>Social outreach</h3><p>A steady presence and direct conversations with the people most likely to buy.</p><ul><li>Content calendar on your channels</li><li>Prospect lists and message drafts</li><li>Follow-up sequences you approve</li></ul></article>
+        <article class="svc"><h3>Reporting</h3><p>One page each month that ties spend and activity to leads and sales.</p><ul><li>Call and form tracking</li><li>Cost per lead by channel</li><li>Clear next steps, in plain English</li></ul></article>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2>How we work together</h2>
+      <p class="sub">You’ll see your first campaigns within a few weeks of signing.</p>
+      <ol class="steps">
+        <li><h3>Audit</h3><p>We review your current ads, social accounts and tracking, and show you what’s leaking.</p></li>
+        <li><h3>Plan</h3><p>We agree on goals, budget and one calendar covering every channel.</p></li>
+        <li><h3>Launch</h3><p>We build, you approve in writing, and we publish from your accounts.</p></li>
+        <li><h3>Improve</h3><p>We check results weekly, cut what doesn’t work and put more into what does.</p></li>
+      </ol>
+    </section>
+
+    <section id="plans">
+      <h2>Simple, flat pricing</h2>
+      <p class="sub">No percentage of your ad spend. You pay the ad platforms directly and keep full ownership of every account.</p>
+      <div class="plans">
+        <div class="plan"><h3>Focus</h3><div class="price">$500<small>/month</small></div><p>One paid channel plus reporting.</p><ul><li>Google or Meta management</li><li>4 new ad variations monthly</li><li>Monthly one-page report</li></ul></div>
+        <div class="plan feat"><h3>Full plan</h3><div class="price">$1,250<small>/month</small></div><p>Ads and social outreach together.</p><ul><li>Google and Meta management</li><li>Social calendar and outreach drafts</li><li>Weekly optimization and reporting</li></ul></div>
+      </div>
+      <p class="note">One-time setup fee of $500 to $1,000 covers tracking, account audit and your first campaigns. We recommend an ad budget of at least $1,000 a month. Prices are examples; edit them to match your offer.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Questions we hear</h2>
+      <div style="margin-top:1.6rem">
+        <details><summary>Do you guarantee results?</summary><p>No one honestly can. We guarantee clear tracking, weekly attention and straight reporting, so you always know what’s working.</p></details>
+        <details><summary>Who owns the ad accounts?</summary><p>You do. We work as partners with admin access, and you can remove us at any time.</p></details>
+        <details><summary>How long is the contract?</summary><p>Month to month after an initial 60-day pilot, with 30 days’ notice to cancel.</p></details>
+        <details><summary>Do I approve ads before they run?</summary><p>Yes. Nothing goes live without your written approval.</p></details>
+        <details><summary>Which industries do you work with?</summary><p>Local services, professional practices and small B2B teams. Tell us about yours on the call.</p></details>
+      </div>
+    </section>
+
+    <div class="contact" id="contact">
+      <h2>Get a free channel audit</h2>
+      <p>Send us your website and the channels you use. We’ll reply within two business days with what we’d change first.</p>
+      <a class="btn" href="mailto:cjohnson@onyxmedias.com?subject=Channel%20audit%20request">Email us to book</a>
+    </div>
+  </main>
+
+  <footer><span>© 2026 Onyx Media</span><span>cjohnson@onyxmedias.com</span></footer>
+</div>
+</body>
+</html>
