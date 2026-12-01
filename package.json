@@ -1,0 +1,17 @@
+{
+  "name": "onyx-media-site",
+  "version": "1.0.0",
+  "description": "Onyx Media marketing agency website",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo \"Static site, nothing to build\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
